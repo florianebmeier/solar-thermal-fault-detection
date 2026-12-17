@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ruff_cache/
+outputs/
+wandb/
+
+# data and results are not part of the repository
+*.csv
+results/
+data/PaSTS/*
+!data/PaSTS/.keep
+preprocess/PaSTS/
+preprocess/PaSTS.zip

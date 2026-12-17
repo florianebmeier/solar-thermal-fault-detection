@@ -1,0 +1,7 @@
+# set exactly one of these two
+checkpoint: null  # path to a model.ckpt written by main.py
+pca: null  # number of components of the PCA baseline
+
+labels: reannotated  # reannotated or original
+data_path: data/PaSTS
+batch_size: 512
